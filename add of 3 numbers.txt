@@ -1,0 +1,8 @@
+#include<stdio.h>
+int add_of_3_num(int a,int b,int c){
+    int result=a+b+c;
+    printf("%d\n",result);
+}
+int main(){
+    add_of_3_num(10,20,30);
+}
